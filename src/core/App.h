@@ -1,5 +1,7 @@
 #pragma once
+#include "hardware/bme/Bme.h"
 #include "screens/home/HomeScreen.h"
+#include "services/WifiManager.h"
 
 class App {
     public:
@@ -7,5 +9,7 @@ class App {
         void update(); 
 
     private:
-        HomeScreen home;
+        Bme bme;
+        HomeScreen home{bme};
+        WifiManager wifiManager;
 };

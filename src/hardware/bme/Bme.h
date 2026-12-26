@@ -1,6 +1,5 @@
 #pragma once
-
-#include <Arduino.h>
+#include <Adafruit_BME280.h>
 
 class Bme {
 public:
@@ -8,9 +7,8 @@ public:
     bool isReady();
     float getTemperature();
     float getHumidity();
-    float getPressure();
 
 private:
     Adafruit_BME280 bme;
-    bool bmeReady;
+    bool bmeReady = false;
 };
