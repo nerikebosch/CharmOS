@@ -9,5 +9,7 @@
 #define I2C_SDA  4
 #define I2C_SCL  3
 
-// Pins for button Middle
-#define ButtonPin 6
+// Pins for buttons
+#define MiddleButton 6
+#define LeftButton 7
+#define RightButton 5
